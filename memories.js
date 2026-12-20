@@ -16,8 +16,8 @@ const MEMORIES = [
     "pinned": true,
     "media": [
       {
-        "filename": "1.jpeg",
-        "src": "1.jpeg",
+        "filename": "1.webp",
+        "src": "1.webp",
         "type": "image",
         "width": 1086,
         "height": 1114,
@@ -25,8 +25,8 @@ const MEMORIES = [
         "orientation": "square"
       },
       {
-        "filename": "2.jpeg",
-        "src": "2.jpeg",
+        "filename": "2.webp",
+        "src": "2.webp",
         "type": "image",
         "width": 1031,
         "height": 712,
@@ -34,8 +34,8 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "3.jpeg",
-        "src": "3.jpeg",
+        "filename": "3.webp",
+        "src": "3.webp",
         "type": "image",
         "width": 1048,
         "height": 729,
@@ -56,7 +56,7 @@ const MEMORIES = [
     "folder": "first date",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.317.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.317.webp",
         "type": "image",
         "width": 1600,
         "height": 739,
@@ -64,7 +64,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.32.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.32.webp",
         "type": "image",
         "width": 1600,
         "height": 739,
@@ -72,7 +72,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.321.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.321.webp",
         "type": "image",
         "width": 1600,
         "height": 739,
@@ -80,7 +80,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.33.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.33.webp",
         "type": "image",
         "width": 1600,
         "height": 739,
@@ -88,7 +88,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.330.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.330.webp",
         "type": "image",
         "width": 1600,
         "height": 739,
@@ -96,7 +96,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-05 at 18.45.34.jpeg",
+        "filename": "WhatsApp Image 2026-10-05 at 18.45.34.webp",
         "type": "image",
         "width": 1296,
         "height": 972,
@@ -104,7 +104,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-05 at 18.45.35.jpeg",
+        "filename": "WhatsApp Image 2026-10-05 at 18.45.35.webp",
         "type": "image",
         "width": 1296,
         "height": 972,
@@ -125,7 +125,7 @@ const MEMORIES = [
     "folder": "gurudwara visit",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.302.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.302.webp",
         "type": "image",
         "width": 1600,
         "height": 739,
@@ -133,7 +133,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.304.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.304.webp",
         "type": "image",
         "width": 737,
         "height": 1600,
@@ -141,7 +141,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.31.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.31.webp",
         "type": "image",
         "width": 739,
         "height": 1600,
@@ -149,7 +149,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.315.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.315.webp",
         "type": "image",
         "width": 737,
         "height": 1600,
@@ -157,7 +157,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.320.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.320.webp",
         "type": "image",
         "width": 900,
         "height": 1600,
@@ -178,7 +178,7 @@ const MEMORIES = [
     "folder": "my beautiful gf",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.30.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.30.webp",
         "type": "image",
         "width": 3120,
         "height": 4160,
@@ -186,7 +186,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.331.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.331.webp",
         "type": "image",
         "width": 3024,
         "height": 4032,
@@ -194,7 +194,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.332.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.332.webp",
         "type": "image",
         "width": 3120,
         "height": 4160,
@@ -215,7 +215,7 @@ const MEMORIES = [
     "folder": "officially revealed",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.291.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.291.webp",
         "type": "image",
         "width": 1200,
         "height": 1600,
@@ -223,7 +223,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.292.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.292.webp",
         "type": "image",
         "width": 1200,
         "height": 1600,
@@ -244,7 +244,7 @@ const MEMORIES = [
     "folder": "manipal visit",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.282.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.282.webp",
         "type": "image",
         "width": 1600,
         "height": 1200,
@@ -265,7 +265,7 @@ const MEMORIES = [
     "folder": "food poisoning",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.28.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.28.webp",
         "type": "image",
         "width": 1200,
         "height": 1600,
@@ -286,7 +286,7 @@ const MEMORIES = [
     "folder": "lead core",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.178.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.178.webp",
         "type": "image",
         "width": 1057,
         "height": 1600,
@@ -294,7 +294,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-05 at 19.18.11.jpeg",
+        "filename": "WhatsApp Image 2026-10-05 at 19.18.11.webp",
         "type": "image",
         "width": 1280,
         "height": 720,
@@ -315,7 +315,7 @@ const MEMORIES = [
     "folder": "soc fair",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.163.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.163.webp",
         "type": "image",
         "width": 739,
         "height": 1600,
@@ -323,7 +323,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.17.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.17.webp",
         "type": "image",
         "width": 900,
         "height": 1600,
@@ -331,7 +331,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-05 at 19.16.31.jpeg",
+        "filename": "WhatsApp Image 2026-10-05 at 19.16.31.webp",
         "type": "image",
         "width": 900,
         "height": 1600,
@@ -352,7 +352,7 @@ const MEMORIES = [
     "folder": "orientation and prep",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.14g.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.14g.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -360,7 +360,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.15.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.15.webp",
         "type": "image",
         "width": 720,
         "height": 1280,
@@ -368,7 +368,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.16.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.16.webp",
         "type": "image",
         "width": 720,
         "height": 1280,
@@ -376,7 +376,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.162.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.162.webp",
         "type": "image",
         "width": 899,
         "height": 1599,
@@ -384,7 +384,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.16k.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.16k.webp",
         "type": "image",
         "width": 720,
         "height": 1280,
@@ -392,7 +392,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.174.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.174.webp",
         "type": "image",
         "width": 720,
         "height": 1280,
@@ -413,7 +413,7 @@ const MEMORIES = [
     "folder": "rakhi",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.54.49.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.54.49.webp",
         "type": "image",
         "width": 4160,
         "height": 3120,
@@ -421,7 +421,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.57.16.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.57.16.webp",
         "type": "image",
         "width": 3120,
         "height": 4160,
@@ -429,7 +429,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.57.17 (1).jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.57.17 (1).webp",
         "type": "image",
         "width": 4160,
         "height": 3120,
@@ -437,7 +437,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.57.17.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.57.17.webp",
         "type": "image",
         "width": 4160,
         "height": 3120,
@@ -445,7 +445,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.57.18.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.57.18.webp",
         "type": "image",
         "width": 4160,
         "height": 3120,
@@ -453,7 +453,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.29.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.29.webp",
         "type": "image",
         "width": 4160,
         "height": 3120,
@@ -474,7 +474,7 @@ const MEMORIES = [
     "folder": "random clicks",
     "media": [
       {
-        "filename": "2.jpeg",
+        "filename": "2.webp",
         "type": "image",
         "width": 950,
         "height": 1600,
@@ -482,7 +482,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.55.20.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.55.20.webp",
         "type": "image",
         "width": 718,
         "height": 1600,
@@ -490,7 +490,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.303.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.303.webp",
         "type": "image",
         "width": 737,
         "height": 1600,
@@ -498,7 +498,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.09.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.09.webp",
         "type": "image",
         "width": 1080,
         "height": 1508,
@@ -506,7 +506,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.10.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.10.webp",
         "type": "image",
         "width": 946,
         "height": 1600,
@@ -514,7 +514,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.101.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.101.webp",
         "type": "image",
         "width": 952,
         "height": 1600,
@@ -522,7 +522,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.11.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.11.webp",
         "type": "image",
         "width": 947,
         "height": 1600,
@@ -530,7 +530,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.110.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.110.webp",
         "type": "image",
         "width": 948,
         "height": 1600,
@@ -538,7 +538,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.111.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.111.webp",
         "type": "image",
         "width": 960,
         "height": 1600,
@@ -546,7 +546,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.12.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.12.webp",
         "type": "image",
         "width": 1080,
         "height": 1428,
@@ -554,7 +554,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.121.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.121.webp",
         "type": "image",
         "width": 951,
         "height": 1600,
@@ -562,7 +562,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.122.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.122.webp",
         "type": "image",
         "width": 960,
         "height": 1600,
@@ -570,7 +570,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.13.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.13.webp",
         "type": "image",
         "width": 952,
         "height": 1600,
@@ -578,7 +578,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.131.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.131.webp",
         "type": "image",
         "width": 945,
         "height": 1600,
@@ -586,7 +586,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.134.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.134.webp",
         "type": "image",
         "width": 1040,
         "height": 1600,
@@ -594,7 +594,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.14.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.14.webp",
         "type": "image",
         "width": 945,
         "height": 1600,
@@ -602,7 +602,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-04 at 19.12.144.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 19.12.144.webp",
         "type": "image",
         "width": 899,
         "height": 1600,
@@ -615,12 +615,12 @@ const MEMORIES = [
         "orientation": "video"
       },
       {
-        "filename": "WhatsApp Video 2026-10-05 at 19.16.29.mp4",
+        "filename": "WhatsApp Video 2026-10-05 at 19.16.29.webm",
         "type": "video",
         "orientation": "video"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.11.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.11.webp",
         "type": "image",
         "width": 738,
         "height": 1600,
@@ -628,7 +628,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.12.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.12.webp",
         "type": "image",
         "width": 738,
         "height": 1600,
@@ -636,7 +636,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.13.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.13.webp",
         "type": "image",
         "width": 738,
         "height": 1600,
@@ -644,7 +644,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.132.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.132.webp",
         "type": "image",
         "width": 738,
         "height": 1600,
@@ -652,7 +652,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.14.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.14.webp",
         "type": "image",
         "width": 738,
         "height": 1600,
@@ -660,7 +660,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.15.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.15.webp",
         "type": "image",
         "width": 738,
         "height": 1600,
@@ -689,7 +689,7 @@ const MEMORIES = [
     "folder": "intelx",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-04 at 18.58.14.jpeg",
+        "filename": "WhatsApp Image 2026-10-04 at 18.58.14.webp",
         "type": "image",
         "width": 1200,
         "height": 1600,
@@ -697,7 +697,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.09.21.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.09.21.webp",
         "type": "image",
         "width": 1200,
         "height": 1600,
@@ -705,7 +705,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Video 2026-10-04 at 18.58.34.mp4",
+        "filename": "WhatsApp Video 2026-10-04 at 18.58.34.webm",
         "type": "video",
         "width": 480,
         "height": 848,
@@ -727,7 +727,7 @@ const MEMORIES = [
     "layoutPattern": "landscape-focus",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.09.02.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.09.02.webp",
         "type": "image",
         "width": 575,
         "height": 1280,
@@ -735,7 +735,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.09.03.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.09.03.webp",
         "type": "image",
         "width": 1280,
         "height": 575,
@@ -743,7 +743,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.08.09.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.08.09.webp",
         "type": "image",
         "width": 1600,
         "height": 900,
@@ -751,7 +751,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Video 2026-10-04 at 18.55.11.mp4",
+        "filename": "WhatsApp Video 2026-10-04 at 18.55.11.webm",
         "type": "video",
         "width": 848,
         "height": 478,
@@ -759,7 +759,7 @@ const MEMORIES = [
         "orientation": "video"
       },
       {
-        "filename": "WhatsApp Image 2026-10-15 at 17.40.50.jpeg",
+        "filename": "WhatsApp Image 2026-10-15 at 17.40.50.webp",
         "type": "image",
         "width": 575,
         "height": 1280,
@@ -767,7 +767,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-15 at 17.40.501.jpeg",
+        "filename": "WhatsApp Image 2026-10-15 at 17.40.501.webp",
         "type": "image",
         "width": 575,
         "height": 1280,
@@ -788,7 +788,7 @@ const MEMORIES = [
     "folder": "event after party",
     "media": [
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.16.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.16.webp",
         "type": "image",
         "width": 1296,
         "height": 972,
@@ -796,7 +796,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.161.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.161.webp",
         "type": "image",
         "width": 1296,
         "height": 972,
@@ -804,7 +804,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.28.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.28.webp",
         "type": "image",
         "width": 1296,
         "height": 972,
@@ -812,7 +812,7 @@ const MEMORIES = [
         "orientation": "landscape"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.30.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.30.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -820,7 +820,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.301.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.301.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -828,7 +828,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.31.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.31.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -836,7 +836,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.312.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.312.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -844,7 +844,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.32.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.32.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -852,7 +852,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.322.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.322.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -860,7 +860,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.02.33.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.02.33.webp",
         "type": "image",
         "width": 960,
         "height": 1280,
@@ -868,7 +868,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Video 2026-10-14 at 00.02.17.mp4",
+        "filename": "WhatsApp Video 2026-10-14 at 00.02.17.webm",
         "type": "video",
         "width": 478,
         "height": 850,
@@ -876,7 +876,7 @@ const MEMORIES = [
         "orientation": "video"
       },
       {
-        "filename": "WhatsApp Video 2026-10-14 at 00.13.54.mp4",
+        "filename": "WhatsApp Video 2026-10-14 at 00.13.54.webm",
         "type": "video",
         "width": 478,
         "height": 850,
@@ -884,7 +884,7 @@ const MEMORIES = [
         "orientation": "video"
       },
       {
-        "filename": "WhatsApp Video 2026-10-14 at 00.14.05.mp4",
+        "filename": "WhatsApp Video 2026-10-14 at 00.14.05.webm",
         "type": "video",
         "width": 848,
         "height": 478,
@@ -892,7 +892,7 @@ const MEMORIES = [
         "orientation": "video"
       },
       {
-        "filename": "WhatsApp Video 2026-10-14 at 00.28.30.mp4",
+        "filename": "WhatsApp Video 2026-10-14 at 00.28.30.webm",
         "type": "video",
         "width": 848,
         "height": 478,
@@ -914,7 +914,7 @@ const MEMORIES = [
     "featured": true,
     "media": [
       {
-        "filename": "1.jpeg",
+        "filename": "1.webp",
         "type": "image",
         "width": 902,
         "height": 1356,
@@ -923,7 +923,7 @@ const MEMORIES = [
         "role": "letter"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.52.40.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.52.40.webp",
         "type": "image",
         "width": 993,
         "height": 1540,
@@ -931,7 +931,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.52.401.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.52.401.webp",
         "type": "image",
         "width": 947,
         "height": 1474,
@@ -939,7 +939,7 @@ const MEMORIES = [
         "orientation": "portrait"
       },
       {
-        "filename": "WhatsApp Image 2026-10-14 at 00.52.402.jpeg",
+        "filename": "WhatsApp Image 2026-10-14 at 00.52.402.webp",
         "type": "image",
         "width": 951,
         "height": 1525,
